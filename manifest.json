@@ -1,0 +1,16 @@
+{
+  "name": "Blablabluff",
+  "short_name": "Blablabluff",
+  "description": "Le jeu de bluff à jouer entre amis sur un seul téléphone.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ff6a3d",
+  "theme_color": "#ff6a3d",
+  "icons": [
+    { "src": "icone.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icone.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
